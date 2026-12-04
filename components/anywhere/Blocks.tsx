@@ -288,3 +288,86 @@ export function TrichyBand() {
     </section>
   )
 }
+
+/* The GroomAnywhere booking app (coming soon). Same idea as the Jayple app,
+   but the professional comes to you. Until launch, bookings go via WhatsApp. */
+const APP_FEATURES = [
+  ['Pick a service', 'Haircut, shave, facial, manicure, massage, bridal and more.'],
+  ['Choose your place', 'Your hotel room, PG, hostel or home.'],
+  ['Pick a time', 'Book for now or later, and get a confirmed slot.'],
+  ['Track and pay', 'See who is coming, track them, and pay in the app.'],
+] as const
+
+export function AppBand({ tone = 'navy' }: { tone?: 'navy' | 'off' }) {
+  const dark = tone === 'navy'
+  return (
+    <section className={dark ? 'bg-navy-deep' : 'bg-surface-off'}>
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 sm:py-20 grid lg:grid-cols-[1.2fr_1fr] gap-12 items-center">
+        <div>
+          <span className="inline-flex items-center gap-2 rounded-full bg-lime px-3 py-1 text-xs font-bold text-navy">
+            App coming soon
+          </span>
+          <h2 className={`mt-4 font-display font-extrabold text-3xl sm:text-4xl leading-tight ${dark ? 'text-white' : 'text-navy'}`}>
+            Book grooming in the {A.name} app.
+          </h2>
+          <p className={`mt-4 text-base sm:text-lg leading-relaxed max-w-xl ${dark ? 'text-text-on-dark-soft' : 'text-text-soft'}`}>
+            Just like booking a salon on Jayple, but the professional comes to you. Customers book for themselves,
+            and hotels, PGs and hostels can book for their guests.
+          </p>
+          <ul className="mt-8 grid sm:grid-cols-2 gap-5">
+            {APP_FEATURES.map(([t, b], i) => (
+              <li key={t} className="flex gap-3">
+                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-lime font-display text-sm font-extrabold text-navy">
+                  {i + 1}
+                </span>
+                <span>
+                  <span className={`block font-bold ${dark ? 'text-white' : 'text-navy'}`}>{t}</span>
+                  <span className={`block text-sm leading-relaxed ${dark ? 'text-text-on-dark-muted' : 'text-text-soft'}`}>{b}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <PrimaryButton href={companyData.whatsapp}>Book on WhatsApp for now</PrimaryButton>
+            <span className={`text-sm ${dark ? 'text-text-on-dark-muted' : 'text-text-muted'}`}>
+              Android and iOS, launching in {companyData.liveCity}.
+            </span>
+          </div>
+        </div>
+
+        {/* Simple phone mock-up of the booking flow */}
+        <div className="flex justify-center" aria-hidden="true">
+          <div className="w-[260px] rounded-[2.5rem] border-[10px] border-navy bg-white p-4 shadow-2xl ring-1 ring-white/10 -rotate-2">
+            <div className="mx-auto mb-4 h-1.5 w-16 rounded-full bg-surface-border" />
+            <p className="font-display text-lg font-extrabold text-navy leading-none">{A.name}</p>
+            <p className="mt-1 text-[11px] text-text-muted">Where should we come?</p>
+            <div className="mt-3 grid grid-cols-2 gap-2">
+              {[['hotel', 'Hotel room'], ['pg', 'PG'], ['hostel', 'Hostel'], ['home', 'Home']].map(([d, l], i) => (
+                <div key={l} className={`flex flex-col items-center rounded-xl border p-1.5 ${i === 0 ? 'border-lime-dark bg-lime/15' : 'border-surface-border'}`}>
+                  <span className="scale-[0.55] -my-4"><Doodle name={d} /></span>
+                  <span className="text-[11px] font-bold text-navy">{l}</span>
+                </div>
+              ))}
+            </div>
+            <p className="mt-4 text-[11px] text-text-muted">Service</p>
+            <div className="mt-1.5 space-y-1.5">
+              {['Haircut & beard', 'Facial'].map((s, i) => (
+                <div key={s} className="flex items-center justify-between rounded-lg bg-surface-off px-3 py-2">
+                  <span className="text-xs font-bold text-navy">{s}</span>
+                  <span className={`h-3.5 w-3.5 rounded-full border-2 ${i === 0 ? 'border-lime-dark bg-lime' : 'border-surface-border'}`} />
+                </div>
+              ))}
+            </div>
+            <p className="mt-4 text-[11px] text-text-muted">Time</p>
+            <div className="mt-1.5 flex gap-1.5">
+              {['Now', '6:00 PM', '7:30 PM'].map((t, i) => (
+                <span key={t} className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${i === 1 ? 'bg-navy text-white' : 'bg-surface-off text-navy'}`}>{t}</span>
+              ))}
+            </div>
+            <div className="mt-5 rounded-full bg-lime py-2.5 text-center text-sm font-extrabold text-navy">Book professional</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

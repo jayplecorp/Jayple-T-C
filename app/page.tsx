@@ -14,13 +14,14 @@ import {
   Stats,
   ContactBand,
   TrichyBand,
+  AppBand,
   telHref,
 } from '@/components/anywhere/Blocks'
 
 export const metadata: Metadata = {
   title: { absolute: `${A.name} ${A.by} | Personal Grooming at Your Place` },
   description:
-    'Personal grooming at your hotel room, PG, hostel or home, by trained professionals carrying a sealed branded kit. Hotels book for their guests with one call. Starting in Trichy.',
+    'Personal grooming at your hotel room, PG, hostel or home, by trained professionals carrying a sealed branded kit. Book in the app or through your hotel. Starting in Trichy.',
   alternates: { canonical: 'https://corporate.jayple.in/' },
 }
 
@@ -59,12 +60,12 @@ export default function HomePage() {
       <Section
         tone="off"
         eyebrow="How it works"
-        title="One call. A trained professional at your door."
-        lead="The same simple flow whether you book through your hotel, your PG or hostel, or directly with us."
+        title="A few taps. A trained professional at your door."
+        lead="The same simple flow whether you book in our app, or through your hotel, PG or hostel."
       >
         <Steps
           steps={[
-            { title: 'You ask', body: 'Tell your hotel front desk or PG/hostel manager, or call or WhatsApp us yourself.' },
+            { title: 'You book', body: 'Book in the GroomAnywhere app, or ask your hotel front desk or PG/hostel manager to book for you.' },
             { title: 'We assign', body: 'We match a trained professional near you for the service and time you need.' },
             { title: 'They arrive', body: 'The professional comes to your place with a sealed, branded kit opened in front of you.' },
             { title: 'Done, cleanly', body: 'The service is done where you are, and the space is left clean.' },
@@ -72,6 +73,8 @@ export default function HomePage() {
         />
         <Link href="/how-it-works" className="mt-8 inline-block text-sm font-bold text-lime-dark">See the full process →</Link>
       </Section>
+
+      <AppBand />
 
       <Section
         eyebrow="Services"
@@ -137,7 +140,7 @@ export default function HomePage() {
           cols={3}
           items={[
             { tag: 'Built', title: 'Jayple booking platform', body: `Salon booking app live in ${companyData.liveCity}, with ${companyData.stats.salonPartners} partner salons. This is how we built our network.` },
-            { tag: 'Now', title: A.name, body: 'Grooming at the customer’s place, starting with hotels, then PGs, hostels and homes.' },
+            { tag: 'Now', title: A.name, body: 'Grooming at the customer’s place, booked in our own app. Hotels first, then PGs, hostels and homes.' },
             { tag: 'Next', title: 'Our own academy', body: 'An academy to train and certify professionals to one standard.' },
           ]}
         />

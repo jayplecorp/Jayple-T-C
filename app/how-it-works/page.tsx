@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import { companyData } from '@/lib/companyData'
-import { A, Hero, PrimaryButton, GhostButton, Section, Cards, Steps, ContactBand, telHref } from '@/components/anywhere/Blocks'
+import { A, AppBand, Hero, PrimaryButton, GhostButton, Section, Cards, Steps, ContactBand } from '@/components/anywhere/Blocks'
 
 export const metadata: Metadata = {
   title: 'How It Works',
   description:
-    'How grooming at your place works: book through your hotel, PG or hostel, or directly with us. A trained professional arrives with a sealed, branded kit.',
+    'How grooming at your place works: book in the GroomAnywhere app, or through your hotel, PG or hostel. A trained professional arrives with a sealed, branded kit.',
   alternates: { canonical: 'https://corporate.jayple.in/how-it-works/' },
 }
 
@@ -15,32 +15,36 @@ export default function HowItWorksPage() {
       <Hero
         crumbs={[{ label: 'Home', href: '/' }, { label: 'How it works', href: '/how-it-works' }]}
         eyebrow="How it works"
-        title="From one call to a finished service,"
+        title="From a few taps to a finished service,"
         highlight="right where you are."
-        lead={`There are two ways to book: through the place you are staying, or directly with us. Either way, the visit is the same. Now available in ${companyData.liveCity}.`}
+        lead={`There are two ways to book: in the ${A.name} app, or through the place you are staying. Either way, the visit is the same. Starting in ${companyData.liveCity}.`}
         image={{ src: '/images/men.webp', alt: 'A trained professional trimming a beard' }}
       >
         <PrimaryButton href="/hotels">For hotels & stays</PrimaryButton>
-        <GhostButton href={telHref}>Book: {companyData.officialPhone}</GhostButton>
+        <GhostButton href={companyData.whatsapp}>Book on WhatsApp</GhostButton>
       </Hero>
 
-      <Section eyebrow="Way 1" title="Through your hotel, PG or hostel">
+      <Section eyebrow="Way 1" title="In the GroomAnywhere app">
         <Steps
           steps={[
-            { title: 'Ask your front desk', body: 'Tell the front desk or your PG/hostel manager what you need and when.' },
-            { title: 'They book us', body: 'Your hotel or manager books the service with us for you.' },
-            { title: 'We come to your room', body: 'A trained professional arrives at your room at the agreed time.' },
+            { title: 'Pick service, place and time', body: 'Choose what you need, where you are (hotel room, PG, hostel or home) and when.' },
+            { title: 'We assign a professional', body: 'We confirm a trained professional near you, and you can see who is coming.' },
+            { title: 'Track and pay in the app', body: 'Follow them to your door, and pay in the app when the service is done.' },
           ]}
         />
+        <p className="mt-8 text-sm text-text-soft">
+          The app is coming soon. Until it launches, book on WhatsApp at{' '}
+          <a href={companyData.whatsapp} className="font-bold text-lime-dark">{companyData.officialPhone}</a>.
+        </p>
       </Section>
 
-      <Section tone="off" eyebrow="Way 2" title="Directly, at your home">
+      <Section tone="off" eyebrow="Way 2" title="Through your hotel, PG or hostel">
         <Steps
           tone="off"
           steps={[
-            { title: 'Call or WhatsApp us', body: `Reach us on ${companyData.officialPhone} with the service, address and time.` },
-            { title: 'We confirm', body: 'We confirm the professional and the time with you.' },
-            { title: 'We come home', body: 'The professional reaches your home with everything needed.' },
+            { title: 'Ask your front desk', body: 'Tell the front desk or your PG/hostel manager what you need and when.' },
+            { title: 'They book us', body: 'Your hotel or manager books the service for you, in our app or with one call.' },
+            { title: 'We come to your room', body: 'A trained professional arrives at your room at the agreed time.' },
           ]}
         />
       </Section>
@@ -62,6 +66,8 @@ export default function HowItWorksPage() {
         title="How we find the right professional."
         lead={`${A.name} draws on the network we built through the Jayple salon booking platform: ${companyData.stats.salonPartners} partner salons, their academies, freelancers and bridal artists. We send someone near you who does the service you asked for.`}
       />
+
+      <AppBand />
 
       <ContactBand title="Ready to book, or to partner?" />
     </>

@@ -9,7 +9,7 @@ import { companyData } from '@/lib/companyData'
 
 const A = companyData.anywhere
 const SITE_DESC =
-  'Personal grooming at your hotel room, PG, hostel or home, by trained professionals with a sealed, branded kit. Hotels book for their guests with one call. Starting in Trichy.'
+  'Personal grooming at your hotel room, PG, hostel or home, by trained professionals with a sealed, branded kit. Book in the app or through your hotel. Starting in Trichy.'
 
 const inter = Inter({
   subsets: ['latin'],

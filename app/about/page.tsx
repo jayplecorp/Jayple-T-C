@@ -104,7 +104,7 @@ export default function AboutPage() {
           cols={3}
           items={[
             { tag: 'Built', title: 'Jayple booking platform', body: `Live in ${companyData.liveCity} on Android, iOS and the web, with ${companyData.stats.salonPartners} partner salons.` },
-            { tag: 'Now', title: A.name, body: 'Hotel partnerships first, then PGs, hostels and homes.' },
+            { tag: 'Now', title: A.name, body: 'Our own booking app, with hotel partnerships first, then PGs, hostels and homes.' },
             { tag: 'Next', title: 'Our own academy', body: 'Train and certify professionals ourselves, to one standard, as we grow to more cities.' },
           ]}
         />

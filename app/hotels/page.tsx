@@ -53,7 +53,7 @@ export default function HotelsPage() {
         <Steps
           steps={[
             { title: 'Guest asks', body: 'A guest or resident asks your front desk or manager for a grooming service.' },
-            { title: 'You book us', body: 'Your team calls or WhatsApps us with the room, the service and the time.' },
+            { title: 'You book us', body: 'Your team books in our app, or calls or WhatsApps us, with the room, the service and the time.' },
             { title: 'We send a professional', body: 'A trained professional arrives with a sealed, branded kit.' },
             { title: 'Service in the room', body: 'The service is done in the room and the space is left clean.' },
           ]}
@@ -85,7 +85,7 @@ export default function HotelsPage() {
           items={[
             {
               q: 'What do we need to provide?',
-              a: 'Nothing beyond a contact person on your team who books for guests. Our professionals bring everything they need.',
+              a: 'Nothing beyond a contact person on your team who books for guests, in our app or by phone. Our professionals bring everything they need.',
             },
             {
               q: 'Who are the professionals?',

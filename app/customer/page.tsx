@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { companyData } from '@/lib/companyData'
 import AppStoreActions from '@/components/AppStoreActions'
-import { A, Hero, PrimaryButton, GhostButton, Section, Cards, ServiceGrid, ContactBand, telHref } from '@/components/anywhere/Blocks'
+import { A, AppBand, Hero, PrimaryButton, GhostButton, Section, Cards, ServiceGrid, ContactBand } from '@/components/anywhere/Blocks'
 
 export const metadata: Metadata = {
   title: 'For Customers',
@@ -22,8 +22,7 @@ export default function CustomerPage() {
         image={{ src: '/images/women.webp', alt: 'A customer booking on her phone' }}
       >
         <PrimaryButton href="/how-it-works">How to book</PrimaryButton>
-        <GhostButton href={telHref}>Call {companyData.officialPhone}</GhostButton>
-        <GhostButton href={companyData.whatsapp}>WhatsApp us</GhostButton>
+        <GhostButton href={companyData.whatsapp}>Book on WhatsApp</GhostButton>
       </Hero>
 
       <Section eyebrow="Made for" title="People who can’t, or would rather not, go to a salon.">
@@ -51,6 +50,8 @@ export default function CustomerPage() {
           ]}
         />
       </Section>
+
+      <AppBand tone="off" />
 
       <Section
         tone="navy"
