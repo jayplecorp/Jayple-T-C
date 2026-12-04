@@ -53,7 +53,7 @@ export default function CareersPage() {
             Looking for Internships?
           </h2>
           <p className="text-base sm:text-lg text-text-on-dark-soft/90 max-w-xl mx-auto leading-relaxed mb-8">
-            We offer remote, project-based internship opportunities where you can contribute directly to active business workflows and build on a live digital salon booking platform.
+            We offer remote, project-based internship opportunities where you can contribute directly to active business workflows and help build grooming that comes to the customer.
           </p>
           <Link
             href="/internships"

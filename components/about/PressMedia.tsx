@@ -61,7 +61,7 @@ export default function PressMedia() {
               </div>
               <div>
                 <dt className="text-text-muted font-semibold uppercase tracking-wider text-[11px] mb-1">Corporate Foundations</dt>
-                <dd className="text-text-soft">Salon discovery &amp; appointment scheduling platform</dd>
+                <dd className="text-text-soft">Personal grooming at your place (hotels, PGs, hostels, homes) by trained professionals; Jayple salon booking platform</dd>
               </div>
               <div>
                 <dt className="text-text-muted font-semibold uppercase tracking-wider text-[11px] mb-1">Operating Geography</dt>

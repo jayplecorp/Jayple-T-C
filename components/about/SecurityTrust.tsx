@@ -32,7 +32,7 @@ export default function SecurityTrust() {
             </h2>
             <div className="text-base sm:text-[17px] text-text-soft leading-relaxed space-y-4">
               <p>
-                At Jayple, we build our platform services with safety and operational integrity in view. We prioritize protecting the transaction paths and account control systems that connect our customers and salon partners.
+                At Jayple, we build our platform services with safety and operational integrity in view. We prioritize protecting the transaction paths and account control systems that connect our customers, hotel and stay partners, professionals and salon partners.
               </p>
               <p>
                 Rather than relying on vague security promises, we implement industry-standard technology frameworks and partner with verified payment service providers to manage checkout flows securely.

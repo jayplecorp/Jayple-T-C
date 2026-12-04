@@ -25,7 +25,7 @@ export default function CareersIntro() {
                   Company Work Context
                 </span>
                 <h2 id="work-context-heading" className="font-display font-extrabold text-[28px] sm:text-[36px] text-navy leading-tight tracking-tight">
-                  Operating a live salon booking platform.
+                  Building grooming that comes to the customer.
                 </h2>
               </motion.div>
             </div>

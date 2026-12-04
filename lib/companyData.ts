@@ -7,9 +7,17 @@ export const companyData = {
   liveCity: 'Trichy',
   paymentProcessor: 'Razorpay',
 
+  // Jayple Anywhere — grooming at the customer's own place. Rename here only.
+  anywhere: {
+    name: 'GroomAnywhere',
+    by: 'by Jayple',
+    tagline: 'Personal grooming at your place, by trained professionals.',
+  },
+  whatsapp: 'https://wa.me/919080971093',
+
   // Verified Stats
   stats: {
-    salonPartners: '25+',
+    salonPartners: '27',
     servicesAvailable: '1,500+',
     avgRating: '4.9★', // Keep if needed, but note Module 0 flags this as unverified
   },
@@ -191,35 +199,35 @@ export interface NavigationGroup {
 
 export const navigationData: NavigationGroup[] = [
   {
-    label: 'Company',
+    label: 'Services',
     items: [
-      { label: 'About Jayple', href: '/about', description: 'The story, purpose, and journey behind Jayple.' },
-      { label: 'Leadership & Team', href: '/team', description: 'Meet the founders, leadership, and people building Jayple.' },
-      { label: 'Company Information', href: '/company', description: 'Access official company identity and corporate information.' },
+      { label: 'How it works', href: '/how-it-works', description: 'From a call to a finished service at your place.' },
+      { label: 'For Hotels & Stays', href: '/hotels', description: 'In-room grooming for hotels, PGs and hostels.' },
+      { label: 'For Customers', href: '/customer', description: 'Grooming at your room, hostel or home.' },
+      { label: 'For Professionals', href: '/partner', description: 'Salons, academies, freelancers and bridal artists.' },
     ],
   },
   {
-    label: 'Platform',
+    label: 'Company',
     items: [
-      { label: 'For Customers', href: '/customer', description: 'Understand the Jayple customer experience.' },
-      { label: 'For Salon Partners', href: '/partner', description: 'Understand the salon partner ecosystem and how businesses grow.' },
-      { label: 'How Jayple Works', href: '/how-it-works', description: 'Understand the digital salon discovery and booking journey.' },
+      { label: 'Our Story', href: '/about', description: 'Why we started, and where we are going.' },
+      { label: 'Leadership & Team', href: '/team', description: 'Meet the people building it.' },
+      { label: 'Company Information', href: '/company', description: 'Official company identity and details.' },
     ],
   },
   {
     label: 'Careers',
     items: [
-      { label: 'Careers at Jayple', href: '/careers', description: "Understand Jayple's work culture and opportunities." },
-      { label: 'Internships', href: '/internships', description: 'Explore current remote project-based internship opportunities.' },
+      { label: 'Careers', href: '/careers', description: 'Work culture and opportunities.' },
+      { label: 'Internships', href: '/internships', description: 'Remote, project-based internships.' },
     ],
   },
   {
     label: 'Resources',
     items: [
-      { label: 'Journal', href: '/blog', description: 'Insights, guides, and updates from the Jayple team.' },
-      { label: 'Security & Trust', href: '/security-trust', description: "Understand Jayple's approach to platform trust." },
-      { label: 'Press & Media', href: '/press-media', description: 'Access official company news and media resources.' },
-      { label: 'Contact', href: '/contact', description: 'Clear contact paths for customers, businesses, and queries.' },
+      { label: 'Security & Trust', href: '/security-trust', description: 'How we keep customers and partners safe.' },
+      { label: 'Press & Media', href: '/press-media', description: 'Official company news and media resources.' },
+      { label: 'Contact', href: '/contact', description: 'Hotels, professionals, customers and press.' },
     ],
   },
 ]

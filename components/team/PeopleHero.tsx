@@ -63,7 +63,7 @@ export default function PeopleHero() {
             transition={{ duration: 0.6, delay: 0.2, ease: EASE }}
             className="text-base sm:text-lg text-text-on-dark-soft/90 leading-relaxed max-w-2xl"
           >
-            Jayple is being built by a growing team working across company direction, technology, finance, marketing, partner success, and telecalling. We are focused on solving real salon scheduling challenges through practical digital platforms.
+            Jayple is being built by a growing team working across company direction, technology, finance, marketing, partner success, and telecalling. We are bringing personal grooming to hotels, PGs, hostels and homes through trained professionals.
           </motion.p>
         </div>
       </div>

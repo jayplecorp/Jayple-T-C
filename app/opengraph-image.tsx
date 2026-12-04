@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 
 export const runtime = 'edge'
-export const alt    = 'Jayple — Book Salon Appointments Instantly'
+export const alt    = 'GroomAnywhere by Jayple — Grooming at your place'
 export const size   = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -50,7 +50,7 @@ export default function OGImage() {
             marginBottom: 16,
           }}
         >
-          Jayple
+          GroomAnywhere
         </div>
 
         {/* Tagline */}
@@ -63,12 +63,12 @@ export default function OGImage() {
             textAlign: 'center',
           }}
         >
-          Book beautiful. Skip the wait.
+          Personal grooming at your place, by trained professionals.
         </div>
 
         {/* Pills */}
         <div style={{ display: 'flex', gap: 12 }}>
-          {['Verified Salons', 'Zero Wait Time', 'Wallet Cashback'].map((label) => (
+          {['Hotels', 'PGs & Hostels', 'Homes'].map((label) => (
             <div
               key={label}
               style={{
@@ -95,7 +95,7 @@ export default function OGImage() {
             color: 'rgba(255,255,255,0.3)',
           }}
         >
-          jayple.in
+          by Jayple · corporate.jayple.in
         </div>
       </div>
     ),

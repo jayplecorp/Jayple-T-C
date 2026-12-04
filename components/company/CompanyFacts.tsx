@@ -52,7 +52,7 @@ export default function CompanyFacts() {
                 Corporate Profile
               </h2>
               <p className="text-base sm:text-lg text-text-soft leading-relaxed mb-6">
-                {companyData.name} operates the {companyData.brandName} platform. We establish verified connections between consumers seeking grooming treatments and salons managing active service calendars.
+                {companyData.name} runs {companyData.anywhere.name}, personal grooming at the customer’s own place (hotels, PGs, hostels and homes) by trained professionals, and operates the {companyData.brandName} salon booking platform.
               </p>
               <p className="text-sm sm:text-base text-text-soft/90 leading-relaxed mb-6">
                 Our operations focus on structural reliability, listing transparency, and ecosystem coordination. By maintaining factual registry disclosures, we ensure high standards of governance across all platform channels.
@@ -205,9 +205,9 @@ export default function CompanyFacts() {
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { num: '25+', label: 'Onboarded Salons', desc: 'Salon partners actively coordinating booking schedules.' },
+              { num: companyData.stats.salonPartners, label: 'Partner Salons', desc: 'Salons onboarded, and the source of our professionals.' },
               { num: '1,500+', label: 'Services Represented', desc: 'Available service treatments listed through the platform.' },
-              { num: 'Trichy', label: 'Service Market', desc: 'Current city where the discovery and booking service is active.' },
+              { num: 'Trichy', label: 'Service Market', desc: 'The city where we are starting.' },
               { num: '6 July 2026', label: 'Platform Launch', desc: 'Public platform deployment date for customer operations.' },
             ].map((metric, idx) => (
               <motion.div

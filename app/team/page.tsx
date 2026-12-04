@@ -8,7 +8,7 @@ import PeopleCulture from '@/components/team/PeopleCulture'
 
 export const metadata: Metadata = {
   title: 'Leadership & Team — Jayple',
-  description: 'Meet the founding leadership, executive officers, and operational team members building the Jayple salon discovery and booking ecosystem.',
+  description: 'Meet the founding leadership, executive officers, and operational team members bringing personal grooming to hotels, PGs, hostels and homes.',
   alternates: { canonical: 'https://corporate.jayple.in/team/' },
 }
 

@@ -4,7 +4,7 @@ import SecurityTrust from '@/components/about/SecurityTrust'
 
 export const metadata: Metadata = {
   title: 'Security & Trust — Jayple',
-  description: 'Understand how Jayple protects user accounts, transaction paths, and details for both customers and salon partners.',
+  description: 'Understand how Jayple protects user accounts, transaction paths, and details for customers, partners and professionals.',
   alternates: { canonical: 'https://corporate.jayple.in/security-trust/' },
 }
 
@@ -19,7 +19,7 @@ export default function SecurityTrustPage() {
       <PageHero
         eyebrow="Security & Trust"
         title="Platform Safety & Integrity"
-        lead="Our commitment to maintaining a secure, verified beauty discovery and appointment scheduling ecosystem."
+        lead="How we keep customers, hotel partners and professionals safe."
         breadcrumbs={breadcrumbs}
       />
       <SecurityTrust />

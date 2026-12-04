@@ -5,6 +5,11 @@ import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import ScrollProgress from '@/components/ScrollProgress'
+import { companyData } from '@/lib/companyData'
+
+const A = companyData.anywhere
+const SITE_DESC =
+  'Personal grooming at your hotel room, PG, hostel or home, by trained professionals with a sealed, branded kit. Hotels book for their guests with one call. Starting in Trichy.'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -22,20 +27,18 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL('https://corporate.jayple.in'),
   title: {
-    default: 'Jayple — Book Salon Appointments Instantly | No Waiting in Trichy',
-    template: '%s | Jayple',
+    default: `${A.name} ${A.by} | Personal Grooming at Your Place`,
+    template: `%s | ${A.name}`,
   },
-  description:
-    'Discover & book verified salons in Trichy instantly. Zero wait time, wallet cashback, secure UPI payments. Download Jayple — India\'s premium salon booking app.',
+  description: SITE_DESC,
   keywords: [
-    'salon booking Trichy',
-    'book salon appointment',
-    'haircut booking app India',
+    'grooming at home Trichy',
+    'in-room salon service hotel',
+    'home salon service Trichy',
+    'grooming for hotel guests',
+    'hostel PG grooming service',
+    'bridal makeup at home Trichy',
     'Jayple',
-    'best salons Trichy',
-    'instant salon booking',
-    'beauty booking app',
-    'wellness booking India',
   ],
   authors: [{ name: 'Jayple' }],
   creator: 'Jayple',
@@ -44,15 +47,15 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: 'https://corporate.jayple.in',
-    siteName: 'Jayple',
-    title: 'Jayple — Book Salon Appointments Instantly',
-    description: 'Discover trusted salons in Trichy, compare services, book instant appointments, and earn cashback.',
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Jayple — Premium Salon Booking' }],
+    siteName: A.name,
+    title: `${A.name} ${A.by} — Grooming at your place`,
+    description: SITE_DESC,
+    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${A.name} ${A.by}` }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jayple — India\'s Premium Salon Booking Platform',
-    description: 'Book verified salons in Trichy. Zero wait time, instant confirmation, wallet cashback.',
+    title: `${A.name} ${A.by} — Grooming at your place`,
+    description: SITE_DESC,
     images: ['/og-image.png'],
   },
   robots: {
@@ -104,7 +107,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               '@graph': [
                 {
                   '@type': 'Organization',
-                  name: 'Jayple',
+                  name: companyData.name,
+                  brand: A.name,
+                  description: SITE_DESC,
                   url: 'https://corporate.jayple.in',
                   logo: 'https://corporate.jayple.in/logo.png',
                   sameAs: [
@@ -113,7 +118,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 },
                 {
                   '@type': 'WebSite',
-                  name: 'Jayple',
+                  name: A.name,
                   url: 'https://corporate.jayple.in',
                   potentialAction: {
                     '@type': 'SearchAction',

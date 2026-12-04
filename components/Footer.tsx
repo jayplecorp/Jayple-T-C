@@ -16,7 +16,7 @@ export default function Footer() {
           
           {/* Brand & Description (spans 2 columns on large screen) */}
           <div className="col-span-2 flex flex-col pr-0 lg:pr-8">
-            <Link href="/" className="flex items-center gap-2.5 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime rounded-md w-fit" aria-label="Jayple Home">
+            <Link href="/" className="flex items-center gap-2.5 mb-5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime rounded-md w-fit" aria-label={`${companyData.anywhere.name} home`}>
               <Image
                 src="/logo.png"
                 alt="Jayple Logo"
@@ -24,12 +24,13 @@ export default function Footer() {
                 height={32}
                 className="rounded-lg"
               />
-              <span className="font-display font-extrabold text-lg text-white">
-                Jay<span className="text-lime">p</span>le
+              <span className="flex flex-col leading-none">
+                <span className="font-display font-extrabold text-lg text-white">{companyData.anywhere.name}</span>
+                <span className="text-[11px] font-semibold text-lime mt-1">{companyData.anywhere.by}</span>
               </span>
             </Link>
             <p className="text-text-on-dark-muted text-sm leading-relaxed max-w-sm mb-6">
-              {companyData.name} is a technology-driven company building a smarter salon discovery and booking ecosystem for customers and salon businesses.
+              {companyData.anywhere.tagline} Hotels, PGs, hostels and homes, served by {companyData.name}.
             </p>
             
             {/* Social Channels */}
@@ -51,7 +52,7 @@ export default function Footer() {
 
             {/* Factual Operations Meta */}
             <p className="text-xs text-text-on-dark-muted leading-relaxed">
-              Live in {companyData.liveCity}, India
+              Starting in {companyData.liveCity}, India
             </p>
           </div>
 
@@ -158,7 +159,7 @@ export default function Footer() {
             &copy; {currentYear} {companyData.name}. All rights reserved.
           </p>
           <p className="text-text-on-dark-muted text-xs">
-            Ecosystem live in Trichy, Tamil Nadu, India · Payment processing powered by Razorpay
+            Starting in Trichy, Tamil Nadu, India
           </p>
         </div>
 

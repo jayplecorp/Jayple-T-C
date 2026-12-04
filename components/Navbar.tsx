@@ -5,8 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { motion, AnimatePresence } from 'framer-motion'
-import { onAppCTAClick } from '@/hooks/useDeeplink'
-import { navigationData, footerLegalLinks, NavigationGroup } from '@/lib/companyData'
+import { companyData, navigationData, footerLegalLinks, NavigationGroup } from '@/lib/companyData'
 import { EASE, TRANSITION_DEFAULT } from '@/lib/tokens'
 
 export default function Navbar() {
@@ -92,7 +91,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between gap-6">
           
           {/* Logo Area */}
-          <Link href="/" className="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded-md" aria-label="Jayple Corporate Home">
+          <Link href="/" className="flex items-center gap-2.5 shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime focus-visible:ring-offset-2 focus-visible:ring-offset-navy rounded-md" aria-label={`${companyData.anywhere.name} home`}>
             <Image
               src="/logo.png"
               alt="Jayple Logo"
@@ -101,8 +100,11 @@ export default function Navbar() {
               className="rounded-lg"
               priority
             />
-            <span className="font-display font-extrabold text-xl text-white tracking-tight">
-              Jay<span className="text-lime">p</span>le
+            <span className="flex flex-col leading-none">
+              <span className="font-display font-extrabold text-lg sm:text-xl text-white tracking-tight">
+                {companyData.anywhere.name}
+              </span>
+              <span className="text-[10px] font-semibold text-lime tracking-wide mt-0.5">{companyData.anywhere.by}</span>
             </span>
           </Link>
 
@@ -207,16 +209,14 @@ export default function Navbar() {
                   : 'text-white/80 hover:text-white border-white/15 hover:bg-white/05 hover:border-white/30'
               }`}
             >
-              Partner with Jayple
+              Join as a professional
             </Link>
-            <a
-              href="#get-app"
-              onClick={onAppCTAClick}
+            <Link
+              href="/hotels"
               className="text-sm font-bold bg-lime hover:bg-lime-bright text-navy px-5 py-2.5 rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime focus-visible:ring-offset-2 focus-visible:ring-offset-navy shadow-lime-sm"
-              aria-label="Explore and download Jayple customer app"
             >
-              Explore Jayple
-            </a>
+              Partner with us
+            </Link>
           </div>
 
           {/* Mobile Menu Trigger */}
@@ -344,22 +344,19 @@ export default function Navbar() {
 
               {/* Sidebar Action Footer */}
               <div className="px-6 py-6 border-t border-white/08 flex flex-col gap-3.5 bg-navy-deep">
-                <a
-                  href="#get-app"
-                  onClick={(e) => {
-                    setMenuOpen(false)
-                    onAppCTAClick(e)
-                  }}
+                <Link
+                  href="/hotels"
+                  onClick={() => setMenuOpen(false)}
                   className="w-full py-3 text-center text-sm font-bold bg-lime hover:bg-lime-bright text-navy rounded-lg transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime"
                 >
-                  Explore Jayple
-                </a>
+                  Partner with us
+                </Link>
                 <Link
                   href="/partner"
                   onClick={() => setMenuOpen(false)}
                   className="w-full py-3 text-center text-sm font-semibold text-white border border-white/20 hover:border-white/40 rounded-lg transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lime"
                 >
-                  Partner with Jayple
+                  Join as a professional
                 </Link>
                 <p className="text-center text-[10px] text-text-on-dark-muted mt-2">
                   &copy; {new Date().getFullYear()} Jayple Private Limited

@@ -38,7 +38,7 @@ export default function CareersHero() {
 
           {/* Description */}
           <p className="text-base sm:text-lg lg:text-xl text-text-on-dark-soft/90 leading-relaxed max-w-2xl mx-auto mb-10">
-            Work on operational tasks and project assignments connected to a platform already in use by customers and salon partners.
+            Work on operational tasks and project assignments connected to a live business serving customers, hotels, professionals and salon partners.
           </p>
 
           {/* Action Buttons */}
