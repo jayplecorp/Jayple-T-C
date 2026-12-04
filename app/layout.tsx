@@ -50,13 +50,13 @@ export const metadata: Metadata = {
     siteName: A.name,
     title: `${A.name} ${A.by} — Grooming at your place`,
     description: SITE_DESC,
-    images: [{ url: '/og-image.png', width: 1200, height: 630, alt: `${A.name} ${A.by}` }],
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: `${A.name} ${A.by}` }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${A.name} ${A.by} — Grooming at your place`,
     description: SITE_DESC,
-    images: ['/og-image.png'],
+    images: ['/og-image.jpg'],
   },
   robots: {
     index: true,
